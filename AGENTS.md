@@ -4,9 +4,9 @@
 
 Наша підтверджена оригінальна робота — під ВОЛЬНІСТЮ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
-**Єдина міжрепозиторна політика:** [Повна політика ліцензування ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
+**Єдина міжрепозиторна політика:** [Повна політика ліцензування ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
-Прочитай [міжрепозиторну політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 Переваги за задумом: свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; більше можливостей і менше залежності. Це цінності, не юридичні гарантії.
 
@@ -117,4 +117,4 @@ direct McCarthy-1960 lineage, not as `my-lisp`.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі «ВОЛЬНОСТІ»: [Політика ліцензування «ВОЛЬНІСТЬ»](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Наші підтверджено оригінальні матеріали — під ВОЛЬНІСТЮ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі «ВОЛЬНОСТІ»: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Наші підтверджено оригінальні матеріали — під ВОЛЬНІСТЮ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
