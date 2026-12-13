@@ -1,14 +1,16 @@
 # ЛІЦЕНЗІЯ ТА ПОХОДЖЕННЯ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
 
-Наш підтверджений оригінальний авторський внесок — під ВОЛЬНІСТЮ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
+Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. GitHub owner, назва репозиторію, fork/import або наявність файла не доводять авторства чи права на перелiцензування.
 
-**Єдина міжрепозиторна політика:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+Наша підтверджена оригінальна робота — під ВОЛЬНІСТЮ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
+
+**Єдина міжрепозиторна політика:** [Повна політика ліцензування ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
 Прочитай [міжрепозиторну політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 Переваги за задумом: свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; більше можливостей і менше залежності. Це цінності, не юридичні гарантії.
 
-Не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `BLOCKED / ASK-OWNER`.
+Не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
 
 
 
