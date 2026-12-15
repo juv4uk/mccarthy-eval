@@ -1,16 +1,16 @@
-# ЛІЦЕНЗІЯ ТА ПОХОДЖЕННЯ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
+# ПРАВА ТА ВОЛЬНОСТІ — ОБОВ'ЯЗКОВО ДЛЯ АГЕНТІВ
 
 Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Зовнішні контриб'ютори й AI/service-generated результати не стають нашими автоматично: перевіряй умови внеску/сервісу та право на ліцензування. GitHub owner, назва репозиторію, fork/import або наявність файла не доводять авторства чи права на перелiцензування.
 
-Наша підтверджена оригінальна робота — під ВОЛЬНІСТЮ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
+Наша підтверджена оригінальна робота — під ВОЛЬНОСТЯМИ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
-**Єдина міжрепозиторна політика:** [Повна політика ліцензування ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика:** [Повна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
 
-Прочитай [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 Переваги за задумом: свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; більше можливостей і менше залежності. Це цінності, не юридичні гарантії.
 
-Не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
+Не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
 
 
 
@@ -46,7 +46,7 @@ ecosystem-контракт.
 - Scope мовної політики — усі авторські репозиторії власника. Форки,
   дзеркала, vendored-залежності й upstream-код не стають авторськими
   через локальну присутність.
-- Канонічний текст `LICENSE` (ВОЛЬНІСТЬ) не змінювати без прямого
+- Канонічний текст `LICENSE` (ВОЛЬНОСТІ) не змінювати без прямого
   рішення власника.
 - Не переписувати Git history і не маскувати невідоме припущенням:
   джерело, provenance та межі доказу мають бути явними — кожне
@@ -117,4 +117,4 @@ direct McCarthy-1960 lineage, not as `my-lisp`.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі «ВОЛЬНОСТІ»: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Наші підтверджено оригінальні матеріали — під ВОЛЬНІСТЮ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
