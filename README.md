@@ -716,4 +716,4 @@ fpga-lisp», коли про це спитали, саме тому, що ост
 
 
 
-Повний алгоритм, переваги та межі: [політика ВОЛЬНОСТІ та авторства](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повний алгоритм, переваги та межі: [політика ВОЛЬНОСТЕЙ та авторства](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
