@@ -4,7 +4,7 @@
 
 Наша підтверджена оригінальна робота — під ВОЛЬНОСТЯМИ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
-**Єдина міжрепозиторна політика:** [Повна політика ліцензування ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика:** [Повна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
 
 Прочитай [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
@@ -117,4 +117,4 @@ direct McCarthy-1960 lineage, not as `my-lisp`.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі «ВОЛЬНОСТІ»: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
