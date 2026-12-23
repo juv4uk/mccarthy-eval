@@ -21,6 +21,8 @@
 
 **Автор реалізації · Author of this implementation:** [AHAPXICT](https://github.com/juv4uk)
 
+**Виправлення історичної атрибуції інструментів:** [заява власника](docs/AUTHORSHIP-ATTRIBUTION-CORRECTION-2026-12-23.md).
+
 **Поточна локальна точка входу:** docs/CURRENT.md  
 **Довідник усіх функцій простою українською:** docs/FUNCTION-GUIDE-UA.md  
 **Локальний пакет джерел:** docs/references/SOURCE-BUNDLE.md  
