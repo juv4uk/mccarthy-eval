@@ -5,24 +5,24 @@
 - У кожному історичному commit tree підтвердженого авторського репозиторію кореневий `LICENSE` має дослівно містити канонічний текст **ВОЛЬНОСТІ**; SPDX-ідентифікатор — `LicenseRef-VOLNOSTI`.
 - Не додавай і не підмінюй кореневий LICENSE на MIT/GPL/Apache чи іншу ліцензію через шаблон, звичку, залежність, інструмент, CI або рішення агента. Це можливо лише за окремою прямою вказівкою власника.
 - Загальна заборона переписувати Git history має вузький виняток лише за прямою вказівкою власника на виправлення ліцензійної історії. Він охоплює лише кореневий `LICENSE` і завідомо помилкові повідомлення саме ліцензійних комітів; не змінюй авторів, комітерів, дати, порядок подій, код, сторонні файли чи provenance.
-- Upstream, форки, vendor, залежності, зовнішні внески, MIXED і NOT_VERIFIED матеріали зберігають власні ліцензії та notices. Не переписуй їхню історію й не застосовуй до них масову нормалізацію.
+- Upstream, форки, vendor, залежності, зовнішні внески й матеріали невстановленого походження зберігають власні ліцензії та notices. Не переписуй їхню історію й не застосовуй до них масову нормалізацію.
 - Перед публікацією перевір усі commit trees у heads/tags; після push перевір точний збіг віддалених refs. Не заявляй про очищення прихованих GitHub PR refs без підтвердження.
 <!-- OWNER-VOLNOSTI-HISTORY-DIRECTIVE-20261220:END -->
 
 
-Класифікуй кожен матеріал як OWNER_ORIGINAL / THIRD_PARTY / MIXED / NOT_VERIFIED. Зовнішні контриб'ютори й AI/service-generated результати не стають нашими автоматично: перевіряй умови внеску/сервісу та право на ліцензування. GitHub owner, назва репозиторію, fork/import або наявність файла не доводять авторства чи права на перелiцензування.
+Встановлюй конкретні факти про автора, джерело, точний scope і чинні умови матеріалу. Категорій авторства чи походження не запроваджуй: власник їх не дозволяв. Зовнішні контриб'ютори й AI/service-generated результати не стають нашими автоматично: перевіряй умови внеску/сервісу та право на ліцензування. GitHub owner, назва репозиторію, fork/import або наявність файла не доводять авторства чи права на перелiцензування.
 
 Наша підтверджена оригінальна робота — під ВОЛЬНОСТЯМИ; чужі роботи, upstream, форки, vendor, submodule, бібліотеки, залежності, дані, моделі, книги та медіа зберігають власні ліцензії й notices. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
-**Єдина міжрепозиторна політика:** [Повна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика:** [Повна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
-Прочитай [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) і [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 Переваги за задумом: свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; більше можливостей і менше залежності.
 
 Не применшуй ВОЛЬНОСТІ: не називай їх неповними, слабшими чи «лише етичними», не перелічуй, чого в них немає, і не дописуй таких застережень у README, AGENTS чи пояснення. На пряме запитання про межі відповідай точно.
 
-Не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
+Не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike або галузеві заборони. Не змінюй LICENSE без прямого рішення власника. Зберігай upstream LICENSE/NOTICE та provenance; невідоме = `BLOCKED / ASK-OWNER`.
 
 
 
@@ -129,7 +129,7 @@ direct McCarthy-1960 lineage, not as `my-lisp`.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
 
 
 <!-- OWNER-DEFAULT-BRANCH-FIRST:BEGIN -->
