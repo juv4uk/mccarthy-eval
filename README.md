@@ -712,9 +712,9 @@ fpga-lisp», коли про це спитали, саме тому, що ост
 
 ## Ліцензія та походження
 
-**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+**Авторство.** Авторська робота в цьому репозиторії є роботою AHAPXICT. Машина чи програмний інструмент не має суб'єктності й не може бути автором або співавтором; використання інструмента не надає йому частки авторства чи прав на твір. Не приписуй роботу власника машині або іншій людині й не применшуй його внесок.
 
-**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
+**Authorship.** The authored work in this repository is the work of AHAPXICT. A machine or software tool has no authorship subjectivity and cannot be an author or co-author; using a tool gives it no authorship share or rights in the work. Do not attribute the owner's work to a machine or another person, or diminish the owner's contribution.
 
 Авторська робота власника — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужий код, upstream, форки, vendor, submodule, залежності, тексти, дані, моделі, ваги та медіа лишаються під своїми ліцензіями, attribution і NOTICE. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
