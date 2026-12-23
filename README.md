@@ -19,6 +19,8 @@
 
 # mccarthy-eval — eval/apply Маккарті 1960 р. у справжньому x86_64 асемблері
 
+**Автор реалізації · Author of this implementation:** [AHAPXICT](https://github.com/juv4uk)
+
 **Поточна локальна точка входу:** docs/CURRENT.md  
 **Довідник усіх функцій простою українською:** docs/FUNCTION-GUIDE-UA.md  
 **Локальний пакет джерел:** docs/references/SOURCE-BUNDLE.md  
@@ -707,6 +709,10 @@ fpga-lisp», коли про це спитали, саме тому, що ост
 
 
 ## Ліцензія та походження
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Наш підтверджений оригінальний авторський внесок — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужий код, upstream, форки, vendor, submodule, залежності, тексти, дані, моделі, ваги та медіа лишаються під своїми ліцензіями, attribution і NOTICE. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
