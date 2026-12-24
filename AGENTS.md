@@ -184,3 +184,11 @@ direct McCarthy-1960 lineage, not as `my-lisp`.
 Зберігай справжні author/committer-метадані upstream і сторонніх контриб'юторів та GitHub-generated merge records. Не переписуй чуже авторство на ім'я власника і не видаляй сторонні LICENSE/NOTICE.
 
 Це правило стосується нових комітів. Не переписуй історичні author/committer поля або наявні attribution trailer-и без окремої прямої вказівки власника. Нормативний документ: [політика ВОЛЬНОСТЕЙ та авторства](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+
+## Один організм · 24.12.2026
+
+Це сховище — частина спільного цілого власника (AHAPXICT). Перед роботою:
+
+- карта всіх сховищ, реєстр авторських робіт і дошка «хто що робить» — у сховищі координації `ecosystem` (`docs/ORGANIZM.uk.md`, `docs/TVORY.uk.md`, `docs/agent-coordination/zaraz/`);
+- перш ніж писати нове, глянь готове: `bash ../ecosystem/scripts/reuse.sh find слово`;
+- автор робіт лише власник: без міток і підписів машини в комітах, PR, issue та файлах.
