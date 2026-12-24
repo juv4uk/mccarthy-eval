@@ -9,6 +9,7 @@ on:
       - 'startup.lisp'
       - 'tests/historical-core/**'
       - 'tests/historical-errata-1959/**'
+      - 'tests/historical-reclamation/**'
       - 'tests/closeout/run.sh'
       - 'docs/HISTORICAL-EVALUATOR-AUDIT.md'
   pull_request:
@@ -18,6 +19,7 @@ on:
       - 'startup.lisp'
       - 'tests/historical-core/**'
       - 'tests/historical-errata-1959/**'
+      - 'tests/historical-reclamation/**'
       - 'tests/closeout/run.sh'
       - 'docs/HISTORICAL-EVALUATOR-AUDIT.md'
   workflow_dispatch:
@@ -35,3 +37,5 @@ jobs:
         run: bash tests/historical-errata-1959/run.sh
       - name: Перевірити корпус опублікованого evaluator 1960 року
         run: bash tests/historical-core/run.sh
+      - name: Перевірити reclamation і fail-closed межі ресурсів
+        run: bash tests/historical-reclamation/run.sh
