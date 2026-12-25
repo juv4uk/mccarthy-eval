@@ -26,6 +26,7 @@ msg_token_too_long:  .asciz "CONDITION kind=TOKEN-TOO-LONG\n"
 msg_unexpected_eof:  .asciz "CONDITION kind=UNEXPECTED-EOF\n"
 msg_unexpected_close: .asciz "CONDITION kind=UNEXPECTED-CLOSE\n"
 msg_source_too_large: .asciz "CONDITION kind=SOURCE-TOO-LARGE\n"
+msg_source_unreadable: .asciz "CONDITION kind=SOURCE-UNREADABLE\n"
 fmt_str:
     .asciz "%s"
 fmt_int:
@@ -390,6 +391,10 @@ fatal_condition:
 
 heap_exhausted:
     lea     msg_heap_exhausted(%rip), %rdi
+    jmp     fatal_condition
+
+source_unreadable:
+    lea     msg_source_unreadable(%rip), %rdi
     jmp     fatal_condition
 
 source_too_large:
@@ -3929,6 +3934,8 @@ main:
     mov     8(%rbx), %rdi        /* argv[1] */
     lea     fmt_mode_r(%rip), %rsi
     call    fopen
+    test    %rax, %rax
+    jz      source_unreadable        /* no such file or no permission */
     mov     %rax, %r12           /* FILE* */
     lea     filebuf(%rip), %rdi
     mov     $1, %rsi

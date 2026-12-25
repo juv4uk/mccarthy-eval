@@ -44,6 +44,8 @@ check 07-symtab-full "$(run "$TMP/syms.lisp")" "$(printf 'CONDITION kind=SYMTAB-
   printf '))\n'
 } > "$TMP/strheap.lisp"
 check 08-strheap-full "$(run "$TMP/strheap.lisp")" "$(printf 'CONDITION kind=STRHEAP-FULL\nEXIT=3')"
+# 10: файла з argv[1] нема -> названа умова, а не segfault
+check 10-source-unreadable "$(run "$TMP/nema-takoho.lisp")" "$(printf 'CONDITION kind=SOURCE-UNREADABLE\nEXIT=3')"
 # 09: 300 програм проти незалежного еталона (reference_mccarthy_1960.py) на
 # звичайній збірці і на збірці з крихітною областю (4096 комірок), де
 # reclamation cycle мусить відбутися багато разів.
