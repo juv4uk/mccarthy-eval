@@ -50,7 +50,7 @@ jobs:
           diff -u "$tmp_dir/expected" "$tmp_dir/actual"
           echo "PASS: 300 generated programs match the independent reference"
           cp "$tmp_dir/generated.lisp" "$tmp_dir/mutated.lisp"
-          printf '\\n(QUOTE NEGATIVE-WITNESS)\\n' >> "$tmp_dir/mutated.lisp"
+          printf '\n(QUOTE NEGATIVE-WITNESS)\n' >> "$tmp_dir/mutated.lisp"
           ./mccarthy-kernel "$tmp_dir/mutated.lisp" > "$tmp_dir/mutated-actual"
           if diff -q "$tmp_dir/expected" "$tmp_dir/mutated-actual" >/dev/null; then
             echo "FAIL: differential comparison accepted a mutated program input"
