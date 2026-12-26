@@ -1,0 +1,52 @@
+name: Решта корпусів проб evaluator
+
+# У сховищі 14 тек tests/*/run.sh, а перевірки кликали лише чотири:
+# historical-core, historical-errata-1959, historical-reclamation і sid8-only.
+# Десять корпусів не запускав ніхто, тож їхня поломка була б невидимою.
+# Кожен корпус збирає mccarthy-kernel.s через gcc і звіряє .lisp із .expected.
+# closeout/run.sh сюди не входить: він жене ті самі три корпуси двічі й
+# потребує qemu-x86_64.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reshta-korpusiv:
+    name: Десять корпусів, яких не запускала жодна перевірка
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Корпус FUNCTION/FUNARG (Appendix B, 1962)
+        run: bash tests/appendix-b-funarg/run.sh
+
+      - name: Корпус PROGRAM (Appendix B)
+        run: bash tests/appendix-b-prog/run.sh
+
+      - name: Корпус PROPLIST (Appendix B)
+        run: bash tests/appendix-b-proplists/run.sh
+
+      - name: Корпус масиву (ARRAY)
+        run: bash tests/array-feature/run.sh
+
+      - name: Корпус розширень засобів (historical facility extensions)
+        run: bash tests/historical-facility-extensions/run.sh
+
+      - name: Бібліотечні функції LISP 1.5 (Appendix A)
+        run: bash tests/lisp15-library-functions/run.sh
+
+      - name: Бібліотечні примітиви LISP 1.5 (Appendix A)
+        run: bash tests/lisp15-library-primitives/run.sh
+
+      - name: Корпус точкових пар (dotted pairs)
+        run: bash tests/reader-dotted-pairs/run.sh
+
+      - name: Діагностика REPL (CONDITION)
+        run: bash tests/repl-diagnostics/run.sh
