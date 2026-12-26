@@ -56,9 +56,10 @@ cpuinfo` (точний збіг, включно з family/model/stepping і по
    or pop push ret sar sete shl shr sub test xchg xor` -- чистий
    скалярний x86-64 baseline.
 2. **Динамічний, найсильніший** -- увесь `tests/historical-core/`
-   корпус (21 fixture, issue #9) запущено під `qemu-x86_64 -cpu
+   корпус (22 fixture у стані main на 2026-12-26, issue #9) запущено під `qemu-x86_64 -cpu
    Conroe` (Intel Core 2, 2006 р., без SSE4.x/AVX/BMI/AES-NI
-   **фізично**, не лише "не використано"). 21/21 дали той самий
+   **фізично**, не лише "не використано"). Поточний прогін Actions
+   `51874735625` від 2026-12-26: 22/22 дали той самий
    результат, що на реальному i5-6400. Це не "у коді не видно
    інструкції" -- це "код справді виконується без апаратної
    спроможності".
@@ -79,8 +80,8 @@ with a structural scan for any VEX-encoded mnemonic or xmm/ymm/zmm
 register, since each catalogue file self-labels its coverage as a
 non-exhaustive "seed". Two independent, empirically confirmed proofs:
 a static disassembly scan (zero matches, zero VEX instructions, plain
-scalar mnemonic set) and a dynamic one -- the full 21-fixture
+scalar mnemonic set) and a dynamic one -- the full 22-fixture
 historical-core corpus re-run under QEMU emulating a 2006 Intel Core 2
-"Conroe" (no SSE4.x/AVX/BMI/AES-NI at all), with all 21 matching the
-real i5-6400's output exactly. Reproduce both with
+"Conroe" (no SSE4.x/AVX/BMI/AES-NI at all), with all 22 matching the
+real i5-6400's output exactly in Actions run `51874735625` (2026-12-26). Reproduce both with
 `tests/isa-baseline/check-isa-baseline.sh`.
