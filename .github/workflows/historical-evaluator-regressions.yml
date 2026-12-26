@@ -41,6 +41,14 @@ jobs:
         run: bash tests/historical-core/run.sh
       - name: Перевірити reclamation і fail-closed межі ресурсів
         run: bash tests/historical-reclamation/run.sh
+      - name: Порівняти 300 випадкових програм із незалежним Python-еталоном
+        run: |
+          tmp_dir="$(mktemp -d)"
+          trap 'rm -rf "$tmp_dir"' EXIT
+          python3 tests/historical-reclamation/reference_mccarthy_1960.py 1960 300 "$tmp_dir/generated.lisp" "$tmp_dir/expected"
+          ./mccarthy-kernel "$tmp_dir/generated.lisp" > "$tmp_dir/actual"
+          diff -u "$tmp_dir/expected" "$tmp_dir/actual"
+          echo "PASS: 300 generated programs match the independent reference"
       - name: Перевірити скалярний x86-64 і виконання на Conroe
         run: |
           if ! command -v qemu-x86_64 >/dev/null 2>&1; then
