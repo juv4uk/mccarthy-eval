@@ -213,8 +213,8 @@ def main():
             continue
         programs.append(text)
         expected.append(value)
-    open(out_src, "w").write("\n".join(programs) + "\n")
-    open(out_exp, "w").write("\n".join(expected) + "\n")
+    open(out_src, "w", encoding="utf-8").write("\n".join(programs) + "\n")
+    open(out_exp, "w", encoding="utf-8").write("\n".join(expected) + "\n")
 
 
 if __name__ == "__main__":
