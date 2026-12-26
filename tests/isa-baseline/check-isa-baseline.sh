@@ -63,7 +63,7 @@ scan_disassembly() {
       fi
     done
   done
-  if grep -qiE '\\bv[a-z0-9]+\\s' "$candidate"; then
+  if grep -qiE '\bv[a-z0-9]+\s' "$candidate"; then
     echo "STATIC FAIL: found a VEX-encoded (V-prefixed) instruction -- AVX/AVX2/FMA3/F16C family"
     failed=1
   fi
@@ -102,10 +102,10 @@ matches_expected() {
 
 # Negative control: append a valid Lisp form to one fixture while keeping
 # its old expected output. QEMU must produce different output.
-first_fixture="$(printf '%s\\n' "$CORPUS_DIR"/*.lisp | head -n 1)"
+first_fixture="$(printf '%s\n' "$CORPUS_DIR"/*.lisp | head -n 1)"
 first_expected="$(cat "${first_fixture%.lisp}.expected")"
 cat "$first_fixture" > "$MUTATED_INPUT"
-printf '\\n(QUOTE NEGATIVE-WITNESS)\\n' >> "$MUTATED_INPUT"
+printf '\n(QUOTE NEGATIVE-WITNESS)\n' >> "$MUTATED_INPUT"
 mutated_actual="$(cd "$REPO_ROOT" && qemu-x86_64 -cpu Conroe "$REPO_ROOT/mccarthy-kernel" "$MUTATED_INPUT" 2>/dev/null)"
 if matches_expected "$mutated_actual" "$first_expected"; then
   echo "QEMU NEGATIVE CONTROL FAIL: appended Lisp form was not detected"
